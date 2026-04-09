@@ -19,6 +19,8 @@ from app.health import router as health_router
 from app.routes import limiter, router as api_router
 from loguru import logger
 
+import utils.transport
+import utils.session
 # Chroma 0.4.x can emit noisy PostHog telemetry logger errors even when telemetry is disabled.
 logging.getLogger("chromadb.telemetry.product.posthog").setLevel(logging.CRITICAL)
 logging.getLogger("posthog").setLevel(logging.CRITICAL)
